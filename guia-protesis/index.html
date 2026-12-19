@@ -108,7 +108,7 @@
     @supports (animation-timeline: view()) {
       @media (prefers-reduced-motion: no-preference) {
         .reveal {
-          animation: reveal-up linear both;
+          animation: reveal-up var(--ease-out) both;
           animation-timeline: view();
           animation-range: entry 0% entry 35%;
         }
