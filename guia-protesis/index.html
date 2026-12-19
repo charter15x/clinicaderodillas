@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0F2C59">
+  <meta name="theme-color" content="#0D1B2A">
   <title>Guía previa: prótesis de rodilla · Dr. Cristóbal Alonso</title>
   <meta name="description" content="Qué es una prótesis de rodilla y cómo prepararse para su cirugía. Información del Dr. Cristóbal Alonso, traumatólogo en Guadalajara.">
   <meta name="robots" content="index, follow">
@@ -19,131 +19,65 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://clinicaderodillas.net/guia-protesis/">
   <link rel="icon" type="image/svg+xml" href="../assets/logo-icon.svg?v=2">
+  <link rel="stylesheet" href="../assets/site.css?v=20261116b">
   <style>
-    :root {
-      --navy: #0F2C59;
-      --navy-2: #163D7A;
-      --white: #FFFFFF;
-      --ink: #1F2937;
-      --ink-2: #374151;
-      --line: #D6DEEA;
-      --soft: #F3F6FB;
-      --wa: #15803D;
-      --wa-hover: #116B33;
-      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
-    html, body { margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      font-size: 18px;
-      line-height: 1.7;
-      color: var(--ink);
-      background: var(--white);
-      -webkit-font-smoothing: antialiased;
-    }
+    body { background: var(--c-white); color: var(--c-navy); font-family: var(--font); -webkit-font-smoothing: antialiased; line-height: 1.7; font-size: 1.05rem; }
     img { max-width: 100%; display: block; }
-    a { color: var(--navy); }
-    .wrap { max-width: 680px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
-    section { padding: 40px 0; }
-    section + section { border-top: 1px solid var(--line); }
-    h1, h2, h3 { color: var(--navy); line-height: 1.25; margin: 0 0 14px; }
-    h1 { font-size: 30px; font-weight: 800; }
-    h2 { font-size: 24px; font-weight: 800; }
-    h3 { font-size: 20px; font-weight: 700; }
-    p { margin: 0 0 16px; color: var(--ink-2); }
-    .eyebrow { font-size: 15px; font-weight: 700; letter-spacing: .04em; color: var(--navy-2); text-transform: uppercase; margin-bottom: 8px; }
-
-    /* Encabezado */
-    .hero { background: var(--navy); color: var(--white); padding: calc(36px + env(safe-area-inset-top, 0px)) 0 40px; text-align: center; }
-    .doc { width: 184px; height: 184px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; margin: 0 auto 14px; border: 4px solid var(--white); }
-    .badge { display: inline-block; background: #E8F5EC; color: #0E5E2B; font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
-    .hero .name { font-size: 22px; font-weight: 800; margin: 0; }
-    .hero .spec { font-size: 17px; opacity: .9; margin: 4px 0 24px; }
-    .hero h1 { color: var(--white); font-size: 28px; margin-bottom: 14px; }
-    .hero p { color: #DCE6F5; font-size: 18px; margin: 0 auto; max-width: 620px; }
-
-    /* Video */
-    .video { position: relative; aspect-ratio: 16 / 9; background: var(--soft); border: 2px dashed #9FB3CF; border-radius: 16px; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--ink-2); padding: 20px; }
-    /* Para poner el video real: sustituye el bloque .video por un <iframe> de YouTube o Vimeo con aspect-ratio 16/9 */
-
-    /* Tarjetas */
-    .cards { display: grid; gap: 16px; margin-top: 8px; }
-    .card { border: 1px solid var(--line); border-radius: 16px; padding: 20px; background: var(--white); display: flex; gap: 16px; align-items: flex-start; }
-    .card .ico { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 14px; background: var(--soft); display: flex; align-items: center; justify-content: center; }
-    .card .ico svg { width: 28px; height: 28px; stroke: var(--navy); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-    .card h3 { margin-bottom: 4px; }
-    .card p { margin: 0; }
-
-    /* FAQ */
-    details { border: 1px solid var(--line); border-radius: 14px; padding: 0; margin-bottom: 12px; background: var(--white); }
-    details[open] { background: var(--soft); }
-    summary { touch-action: manipulation; user-select: none; -webkit-user-select: none; cursor: pointer; font-weight: 700; color: var(--navy); padding: 18px 20px; font-size: 18px; list-style: none; min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { content: "+"; font-size: 26px; line-height: 1; color: var(--navy-2); }
-    details[open] summary::after { content: "−"; }
-    details .ans { padding: 0 20px 18px; color: var(--ink-2); }
-    details .ans p:last-child { margin-bottom: 0; }
-    details[open] .ans { animation: ans-in 200ms var(--ease-out); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; padding-left: max(1.25rem, env(safe-area-inset-left, 0px)); padding-right: max(1.25rem, env(safe-area-inset-right, 0px)); }
+    .gp-section { padding: 3.5rem 0; border-bottom: 1px solid var(--c-line); }
+    .gp-section--gray { background: var(--c-gray-bg); }
+    .gp-section h2 { font-size: clamp(1.45rem, 2.4vw, 1.85rem); font-weight: 700; line-height: 1.25; color: var(--c-navy); margin: 0 0 .85rem; }
+    .gp-section p { color: var(--c-text-2); margin: 0 0 1rem; }
+    .gp-hero { padding: 3rem 0 3.25rem; background: linear-gradient(90deg, #F6F8FA 0%, #FFFFFF 60%); border-bottom: 1px solid var(--c-line); }
+    .gp-hero__grid { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; }
+    .gp-hero__photo { width: 100%; max-width: 240px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--c-line); }
+    .gp-hero h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: clamp(2rem, 4.2vw, 2.9rem); letter-spacing: -.02em; line-height: 1.1; color: var(--c-navy); margin: 0 0 1rem; }
+    .gp-hero__who { font-size: .98rem; color: var(--c-text-2); margin: 1.1rem 0 0; }
+    .gp-hero__who strong { color: var(--c-navy); font-weight: 600; }
+    .gp-hero__lead { color: var(--c-text-2); font-size: 1.1rem; margin: 1rem 0 0; }
+    .gp-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+    .gp-actions .btn { min-height: 52px; padding: .75rem 1.3rem; font-size: 1rem; text-decoration: none; }
+    .gp-link { display: inline-flex; align-items: center; min-height: 48px; color: var(--c-blue); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+    .gp-steps { list-style: none; margin: 0; padding: 0; counter-reset: paso; }
+    .gp-steps li { counter-increment: paso; display: grid; grid-template-columns: 2.6rem 1fr; gap: .5rem; padding: 1rem 0; border-top: 1px solid var(--c-line); }
+    .gp-steps li:first-child { border-top: 0; padding-top: 0; }
+    .gp-steps li::before { content: counter(paso); font-family: Georgia, serif; font-weight: 700; font-size: 1.6rem; color: var(--c-blue); line-height: 1.1; }
+    .gp-steps h3 { font-size: 1.1rem; font-weight: 700; color: var(--c-navy); margin: 0 0 .2rem; }
+    .gp-steps p { margin: 0; color: var(--c-text-2); }
+    .gp-faq details { background: var(--c-white); border: 1px solid var(--c-line); border-radius: var(--radius); margin-bottom: .75rem; box-shadow: var(--shadow-sm); }
+    .gp-faq details[open] { background: var(--c-gray-bg); }
+    .gp-faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.1rem; min-height: 56px; font-weight: 600; color: var(--c-navy); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+    .gp-faq summary::-webkit-details-marker { display: none; }
+    .gp-faq summary::after { content: "+"; font-size: 1.5rem; line-height: 1; color: var(--c-blue); }
+    .gp-faq details[open] summary::after { content: "–"; }
+    .gp-faq .ans { padding: 0 1.1rem 1rem; color: var(--c-text-2); }
+    .gp-faq .ans p { margin: 0; }
+    .gp-faq details[open] .ans { animation: ans-in 200ms cubic-bezier(0.23, 1, 0.32, 1); }
     @keyframes ans-in { from { opacity: 0; transform: translateY(-4px); } }
-
-    /* PDF */
-    .pdf { border: 2px solid #BFD3EE; background: #F7FAFF; border-radius: 18px; padding: 24px; text-align: center; }
-    .pdf h2 { margin-bottom: 8px; }
-    .btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 14px 22px; border-radius: 14px; font-size: 19px; font-weight: 700; text-decoration: none; text-align: center; transition: transform 160ms var(--ease-out), background-color 160ms var(--ease-out); touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
-    .btn:active { transform: scale(0.97); }
-    .btn svg { width: 24px; height: 24px; flex: 0 0 24px; }
-    .btn-solid { background: var(--navy); color: var(--white); }
-    .btn-wa { background: var(--wa); color: var(--white); }
-    .btn-line { background: var(--white); color: var(--navy); border: 2px solid var(--navy); }
+    .gp-note { font-size: .92rem; color: var(--c-text-2); margin: .75rem 0 0; }
+    .gp-closing { background: var(--c-gray-bg); }
+    .gp-closing .btn { min-height: 52px; text-decoration: none; }
+    .gp-footer { background: var(--c-navy); color: #C9D6EA; padding: 2rem 0 calc(2rem + env(safe-area-inset-bottom, 0px)); font-size: .95rem; }
+    .gp-footer p { margin: 0 0 .5rem; color: #C9D6EA; }
+    .gp-footer strong { color: #fff; }
+    .gp-footer a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .gp-footer .disc { font-size: .85rem; opacity: .85; border-top: 1px solid rgba(255,255,255,.2); padding-top: .9rem; margin-top: .9rem; }
+    .gp-header { border-bottom: 1px solid var(--c-line); background: var(--c-white); }
+    .gp-header__inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+    .gp-header .brand { color: var(--c-navy); text-decoration: none; }
+    .gp-header .brand__name { font-size: 1.05rem; }
+    .gp-header a:focus-visible, .gp-section a:focus-visible, .gp-faq summary:focus-visible, .gp-footer a:focus-visible, .btn:focus-visible { outline: 3px solid var(--c-blue-2); outline-offset: 3px; }
+    .reveal { animation: reveal-up linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+    @keyframes reveal-up { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
     @media (hover: hover) and (pointer: fine) {
-      .btn-solid:hover { background: var(--navy-2); }
-      .btn-wa:hover { background: var(--wa-hover); }
-      .btn-line:hover { background: var(--soft); }
+      .gp-link:hover { color: var(--c-blue-hover); }
     }
-    .stack { display: grid; gap: 12px; margin-top: 18px; }
-
-    /* Revelado al hacer scroll (CSS scroll-driven). Sin soporte o con movimiento reducido, el contenido se ve normal. */
-    @supports (animation-timeline: view()) {
-      @media (prefers-reduced-motion: no-preference) {
-        .reveal {
-          animation: reveal-up var(--ease-out) both;
-          animation-timeline: view();
-          animation-range: entry 0% entry 35%;
-        }
-      }
+    @media (min-width: 720px) {
+      .gp-hero__grid { grid-template-columns: 240px 1fr; gap: 2.5rem; }
     }
-    @keyframes reveal-up {
-      from { opacity: 0; transform: translateY(24px); }
-      to { opacity: 1; transform: none; }
-    }
-
-    /* Cierre */
-    .close { background: var(--soft); }
-    .close p.lead { font-size: 19px; color: var(--ink); }
-
-    footer { background: var(--navy); color: #C9D6EA; padding: 32px 0 calc(40px + env(safe-area-inset-bottom, 0px)); font-size: 16px; }
-    footer .who { color: var(--white); font-weight: 700; font-size: 18px; margin: 0 0 6px; }
-    footer p { color: #C9D6EA; margin: 0 0 10px; font-size: 16px; }
-    footer .disc { font-size: 14px; opacity: .85; border-top: 1px solid rgba(255,255,255,.2); padding-top: 14px; margin-top: 14px; }
-
-    a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid #B45309; outline-offset: 3px; }
-    footer a { color: var(--white); }
-    .pdf-help { font-size: 16px; margin: 12px 0 0; }
-    .cta-top, .cta-mid { margin-top: 20px; }
-    .cta-top { max-width: 420px; margin-left: auto; margin-right: auto; }
-
     @media print {
-      .hero { background: none; color: var(--ink); }
-      .hero h1, .hero .name, .hero .spec { color: var(--ink); }
-      .btn, .cta-top, .cta-mid, footer a { display: none; }
+      .gp-actions, .btn, .gp-header { display: none; }
       .reveal { animation: none !important; opacity: 1 !important; }
-    }
-
-    @media (max-width: 380px) {
-      body { font-size: 17px; }
-      h1, .hero h1 { font-size: 26px; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { transition: none !important; animation: none !important; }
@@ -151,120 +85,103 @@
   </style>
 </head>
 <body>
-
-  <header class="hero" id="top">
-    <div class="wrap">
-      <img class="doc" src="../images/dr-alonso-cirugia.jpg" alt="Dr. Cristóbal Alonso">
-      <span class="badge">✓ Médico certificado por el Consejo Mexicano de Traumatología y Ortopedia</span>
-      <p class="name">Dr. Cristóbal Alonso</p>
-      <p class="spec">Traumatología y Ortopedia · Cirugía de Rodilla</p>
-      <h1>Guía previa: ¿Qué es una prótesis de rodilla y cómo prepararse para su cirugía?</h1>
-      <p>Mientras llega la fecha de su intervención, revisar esta información le ayudará a resolver dudas y llegar en mejores condiciones físicas para una recuperación más rápida y segura.</p>
-      <a class="btn btn-wa cta-top" href="https://wa.me/523313427809?text=Hola%20Dr.%20Alonso%2C%20revis%C3%A9%20la%20gu%C3%ADa%20de%20pr%C3%B3tesis%20de%20rodilla%20y%20tengo%20una%20duda%20sobre%20mi%20cirug%C3%ADa." target="_blank" rel="noopener">Escribir al doctor por WhatsApp</a>
+  <header class="gp-header">
+    <div class="wrap gp-header__inner">
+      <a class="brand" href="../index.html" aria-label="Clínica de Rodilla Guadalajara, ir al inicio"><img class="brand__icon" src="../assets/logo-icon.svg?v=2" alt="" width="42" height="42"><span class="brand__text"><span class="brand__name">Clínica de Rodilla</span><span class="brand__city">GUADALAJARA</span></span></a>
     </div>
   </header>
 
-  <main>
-    <!-- Video del doctor: pendiente. Cuando exista, agregar aquí una sección con iframe 16:9. -->
+  <main id="top">
 
-    <section>
-      <div class="wrap">
-        <h2 class="reveal">¿En qué consiste la cirugía?</h2>
-        <p>La prótesis de rodilla sustituye únicamente las superficies de cartílago y hueso que se han desgastado. Esas superficies se reemplazan por componentes protésicos de alta durabilidad, lo que suele aliviar el dolor y devuelve la movilidad de la articulación.</p>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2 class="reveal">3 datos clave que debe saber</h2>
-        <div class="cards">
-          <article class="card reveal">
-            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <div>
-              <h3>Duración</h3>
-              <p>La cirugía dura aproximadamente de 60 a 90 minutos.</p>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M10 22l1-6-2-3 3-3 3 2 2 1M13 13l2 4v5"/></svg></div>
-            <div>
-              <h3>Movilidad temprana</h3>
-              <p>La mayoría de los pacientes comienzan a caminar con apoyo (andadera) a las 24 horas de la cirugía.</p>
-            </div>
-          </article>
-          <article class="card reveal">
-            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 10l2 2 4-4M9 16h6"/></svg></div>
-            <div>
-              <h3>Preparación previa</h3>
-              <p>Fortalecer el músculo del muslo (cuádriceps) antes de operar hace más sencilla la rehabilitación.</p>
-            </div>
-          </article>
+    <section class="gp-hero">
+      <div class="wrap gp-hero__grid">
+        <img class="gp-hero__photo" src="../images/dr-alonso-cirugia.jpg" alt="Dr. Cristóbal Alonso">
+        <div>
+          <h1>Prótesis de rodilla: qué es y cómo prepararse</h1>
+          <p class="gp-hero__who"><strong>Dr. Cristóbal Alonso</strong><br>Traumatología y Ortopedia · Guadalajara</p>
+          <p class="gp-hero__lead">Mientras llega la fecha de su intervención, esta información le ayudará a resolver dudas y a llegar en mejores condiciones para una recuperación más rápida y segura.</p>
+          <div class="gp-actions">
+            <a class="btn btn-solid" href="https://wa.me/523313427809?text=Hola%20Dr.%20Alonso%2C%20revis%C3%A9%20la%20gu%C3%ADa%20de%20pr%C3%B3tesis%20de%20rodilla%20y%20tengo%20una%20duda%20sobre%20mi%20cirug%C3%ADa." target="_blank" rel="noopener">Escribir al doctor por WhatsApp</a>
+          </div>
         </div>
-        <a class="btn btn-wa cta-mid" href="https://wa.me/523313427809?text=Hola%20Dr.%20Alonso%2C%20revis%C3%A9%20la%20gu%C3%ADa%20de%20pr%C3%B3tesis%20de%20rodilla%20y%20tengo%20una%20duda%20sobre%20mi%20cirug%C3%ADa." target="_blank" rel="noopener">Escribir al doctor por WhatsApp</a>
       </div>
     </section>
 
-    <section>
+    <section class="gp-section">
+      <div class="wrap">
+        <h2 class="reveal">En qué consiste la cirugía</h2>
+        <p class="reveal">La prótesis de rodilla sustituye solo las superficies de cartílago y hueso que se han desgastado. Esas superficies se reemplazan por componentes de alta durabilidad, lo que suele aliviar el dolor y devolver la movilidad de la articulación.</p>
+      </div>
+    </section>
+
+    <section class="gp-section gp-section--gray">
+      <div class="wrap">
+        <h2 class="reveal">Lo que debe saber</h2>
+        <ol class="gp-steps">
+          <li class="reveal"><div><h3>La cirugía dura de 60 a 90 minutos</h3><p>El tiempo exacto depende de cada caso.</p></div></li>
+          <li class="reveal"><div><h3>Camina con apoyo a las 24 horas</h3><p>La mayoría de los pacientes comienzan a caminar con andadera.</p></div></li>
+          <li class="reveal"><div><h3>Fortalezca el muslo antes de operar</h3><p>El cuádriceps hace más sencilla la rehabilitación.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gp-section">
       <div class="wrap">
         <h2 class="reveal">Preguntas frecuentes</h2>
-        <details>
-          <summary>¿Cuánto dura una prótesis de rodilla?</summary>
-          <div class="ans"><p>Con una técnica y un seguimiento adecuados, muchas prótesis duran décadas. Su duración depende de la actividad, el peso y los cuidados posteriores. Yo le daré una recomendación personalizada.</p></div>
-        </details>
-        <details>
-          <summary>¿Qué necesito preparar en casa antes de operarme?</summary>
-          <div class="ans"><p>Acondicione un espacio seguro para caminar, con la ruta libre de tapetes y cables. Prepare una silla con respaldo y brazos, una andadera si se la indicaron y un lugar a la altura para sus cosas.</p></div>
-        </details>
-        <details>
-          <summary>¿Por qué es importante hacer ejercicios antes de la cirugía?</summary>
-          <div class="ans"><p>Un músculo fuerte antes de operar facilita los primeros días de movilidad y hace más sencilla la rehabilitación. La guía de ejercicios de más abajo tiene ejercicios sencillos para hacer en casa.</p></div>
-        </details>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <div class="pdf reveal">
-          <h2>Guía de ejercicios previos a la cirugía</h2>
-          <p>Rutina segura e ilustrada para fortalecer su rodilla en casa mientras espera su fecha quirúrgica.</p>
-          <a class="btn btn-solid" href="https://clinicaderodillas.net/ejercicios-protesis.html">
-            Ver los ejercicios
-          </a>
-          <p class="pdf-help">Se abre en esta misma pantalla. Para volver a la guía, use el botón Regresar de su navegador.</p>
+        <div class="gp-faq">
+          <details>
+            <summary>¿Cuánto dura una prótesis de rodilla?</summary>
+            <div class="ans"><p>Con una técnica y un seguimiento adecuados, muchas duran décadas. Depende de la actividad, el peso y los cuidados. Yo le daré una recomendación personalizada.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué preparo en casa antes de operarme?</summary>
+            <div class="ans"><p>Un espacio seguro para caminar, sin tapetes ni cables. Una silla con respaldo y brazos, la andadera si se la indicaron, y sus cosas a la altura de la mano.</p></div>
+          </details>
+          <details>
+            <summary>¿Por qué hacer ejercicio antes de la cirugía?</summary>
+            <div class="ans"><p>Un músculo fuerte facilita los primeros días de movilidad. La guía de ejercicios tiene rutinas sencillas para hacer en casa.</p></div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="close">
+    <section class="gp-section gp-section--gray">
       <div class="wrap">
-        <h2 class="reveal">¿Tiene dudas sobre su caso o desea conocer opciones de atención?</h2>
-        <p class="lead">Cada rodilla tiene un grado distinto de desgaste. Si desea una revisión personalizada de sus radiografías, una segunda opinión o información sobre atención particular en Guadalajara, puede comunicarse directamente con mi equipo.</p>
-        <div class="stack">
-          <!-- Número real de WhatsApp del consultorio: 33 1342 7809 (523313427809). -->
-          <a class="btn btn-wa" href="https://wa.me/523313427809?text=Hola%20Dr.%20Alonso%2C%20revis%C3%A9%20la%20gu%C3%ADa%20de%20pr%C3%B3tesis%20de%20rodilla%20y%20tengo%20una%20duda%20sobre%20mi%20cirug%C3%ADa." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>
-            Enviar mensaje directo al doctor
-          </a>
-          <a class="btn btn-line" href="https://clinicaderodillas.net/">Ver trayectoria, hospitales y redes del doctor</a>
+        <h2 class="reveal">Ejercicios para hacer en casa</h2>
+        <p class="reveal">Rutinas sencillas e ilustradas para fortalecer la rodilla mientras espera su fecha.</p>
+        <div class="gp-actions reveal">
+          <a class="btn btn-ghost" href="https://clinicaderodillas.net/ejercicios-protesis.html">Ver los ejercicios</a>
+        </div>
+        <p class="gp-note reveal">Se abre en esta misma pantalla. Para volver a la guía, use el botón Regresar de su navegador.</p>
+      </div>
+    </section>
+
+    <section class="gp-section gp-closing">
+      <div class="wrap">
+        <h2 class="reveal">¿Quiere una revisión de sus radiografías o una segunda opinión?</h2>
+        <p class="reveal">Cada rodilla tiene un grado distinto de desgaste. Puede escribirme directamente.</p>
+        <div class="gp-actions reveal">
+          <a class="btn btn-solid" href="https://wa.me/523313427809?text=Hola%20Dr.%20Alonso%2C%20revis%C3%A9%20la%20gu%C3%ADa%20de%20pr%C3%B3tesis%20de%20rodilla%20y%20tengo%20una%20duda%20sobre%20mi%20cirug%C3%ADa." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-ghost" href="https://clinicaderodillas.net/">Ver trayectoria, hospitales y redes</a>
         </div>
       </div>
     </section>
+
   </main>
+
+  <footer class="gp-footer">
+    <div class="wrap">
+      <p><strong>Dr. Cristóbal Alonso</strong> · Traumatología y Ortopedia</p>
+      <p>Atención privada en Guadalajara, Jalisco · Instagram: <a href="https://instagram.com/traumagdl" target="_blank" rel="noopener">@traumagdl</a></p>
+      <p class="disc">Este material es informativo y no sustituye una valoración médica presencial.</p>
+      <p><a href="#top">Volver arriba</a></p>
+    </div>
+  </footer>
 
   <script>
     window.addEventListener("beforeprint", function () {
       document.querySelectorAll("details").forEach(function (d) { d.open = true; });
     });
   </script>
-
-  <footer>
-    <div class="wrap">
-      <p class="who">Dr. Cristóbal Alonso · Traumatología y Ortopedia</p>
-      <p>Atención privada en Guadalajara, Jalisco · Instagram: <a href="https://instagram.com/traumagdl" target="_blank" rel="noopener">@traumagdl</a></p>
-      <p><a href="#top">Volver arriba</a></p>
-      <p class="disc">Este material es estrictamente informativo y no sustituye una valoración médica presencial.</p>
-    </div>
-  </footer>
-
 </body>
 </html>
