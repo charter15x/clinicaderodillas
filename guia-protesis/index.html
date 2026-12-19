@@ -104,6 +104,21 @@
     }
     .stack { display: grid; gap: 12px; margin-top: 18px; }
 
+    /* Revelado al hacer scroll (CSS scroll-driven). Sin soporte o con movimiento reducido, el contenido se ve normal. */
+    @supports (animation-timeline: view()) {
+      @media (prefers-reduced-motion: no-preference) {
+        .reveal {
+          animation: reveal-up linear both;
+          animation-timeline: view();
+          animation-range: entry 0% entry 35%;
+        }
+      }
+    }
+    @keyframes reveal-up {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: none; }
+    }
+
     /* Cierre */
     .close { background: var(--soft); }
     .close p.lead { font-size: 19px; color: var(--ink); }
@@ -140,7 +155,7 @@
   <main>
     <section>
       <div class="wrap">
-        <h2>Mensaje breve del Dr. Cristóbal Alonso antes de su cirugía</h2>
+        <h2 class="reveal">Mensaje breve del Dr. Cristóbal Alonso antes de su cirugía</h2>
         <!-- PEGAR AQUÍ EL VIDEO: reemplaza el bloque .video por un <iframe> de YouTube o Vimeo (16:9). -->
         <div class="video" role="img" aria-label="Espacio para el video del doctor">
           <span>Video del Dr. Cristóbal Alonso (próximamente)</span>
@@ -150,30 +165,30 @@
 
     <section>
       <div class="wrap">
-        <h2>¿En qué consiste la cirugía?</h2>
+        <h2 class="reveal">¿En qué consiste la cirugía?</h2>
         <p>La prótesis de rodilla sustituye únicamente las superficies de cartílago y hueso que se han desgastado. Esas superficies se reemplazan por componentes protésicos de alta durabilidad, lo que elimina el dolor y devuelve la movilidad de la articulación.</p>
       </div>
     </section>
 
     <section>
       <div class="wrap">
-        <h2>3 datos clave que debe saber</h2>
+        <h2 class="reveal">3 datos clave que debe saber</h2>
         <div class="cards">
-          <article class="card">
+          <article class="card reveal">
             <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
             <div>
               <h3>Duración</h3>
               <p>La cirugía dura aproximadamente de 60 a 90 minutos.</p>
             </div>
           </article>
-          <article class="card">
+          <article class="card reveal">
             <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 20v-5l3-2 2 3 4-2"/><circle cx="14" cy="5" r="2"/><path d="M9 11l1-4 3 1"/></svg></div>
             <div>
               <h3>Movilidad temprana</h3>
               <p>La mayoría de los pacientes comienzan a caminar con apoyo (andadera) a las 24 horas de la cirugía.</p>
             </div>
           </article>
-          <article class="card">
+          <article class="card reveal">
             <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg></div>
             <div>
               <h3>Preparación previa</h3>
@@ -186,7 +201,7 @@
 
     <section>
       <div class="wrap">
-        <h2>Preguntas frecuentes</h2>
+        <h2 class="reveal">Preguntas frecuentes</h2>
         <details>
           <summary>¿Cuánto dura una prótesis de rodilla?</summary>
           <div class="ans"><p>Con una técnica y un seguimiento adecuados, muchas prótesis duran décadas. Su duración depende de la actividad, el peso y los cuidados posteriores. Su médico le dará una recomendación personalizada.</p></div>
@@ -204,7 +219,7 @@
 
     <section>
       <div class="wrap">
-        <div class="pdf">
+        <div class="pdf reveal">
           <h2>📄 Guía de ejercicios previos a la cirugía (PDF)</h2>
           <p>Rutina segura e ilustrada para fortalecer su rodilla en casa mientras espera su fecha quirúrgica.</p>
           <!-- Enlace de la guía PDF de ejercicios (ya existe en el sitio). -->
