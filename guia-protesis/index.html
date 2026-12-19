@@ -75,6 +75,17 @@
     .gp-foot-grid p { color: #fff; margin: 0 0 .25rem; }
     .gp-foot-grid a { color: #fff; }
     @media (min-width: 640px) { .gp-foot-grid { grid-template-columns: 1fr 1fr; } }
+    .gp-benefits { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: 1rem; }
+    .gp-benefits li { background: var(--c-white); border: 1px solid var(--c-line); border-radius: var(--radius); padding: 1rem 1.1rem; box-shadow: var(--shadow-sm); }
+    .gp-benefits h3 { font-size: 1.05rem; font-weight: 700; color: var(--c-navy); margin: 0 0 .25rem; }
+    .gp-benefits p { margin: 0; color: var(--c-text-2); }
+    .gp-sub { font-size: 1.1rem; font-weight: 700; color: var(--c-navy); margin: 1.75rem 0 .5rem; }
+    .gp-checks { list-style: none; margin: 0; padding: 0; }
+    .gp-checks li { position: relative; padding: .45rem 0 .45rem 1.6rem; color: var(--c-text-2); border-top: 1px solid var(--c-line); }
+    .gp-checks li:first-child { border-top: 0; }
+    .gp-checks li::before { content: ""; position: absolute; left: .1rem; top: .95rem; width: .6rem; height: .6rem; border-radius: 50%; background: #25D366; }
+    .gp-steps li:has(> div > p) { }
+    @media (min-width: 640px) { .gp-benefits { grid-template-columns: repeat(3, 1fr); } }
     .gp-header { border-bottom: 1px solid var(--c-line); background: var(--c-white); }
     .gp-header__inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
     .gp-header .brand { color: var(--c-navy); text-decoration: none; }
@@ -123,49 +134,129 @@
 
     <section class="gp-section">
       <div class="wrap">
-        <h2 class="reveal">En qué consiste la cirugía</h2>
-        <p class="reveal">La prótesis de rodilla sustituye solo las superficies de cartílago y hueso que se han desgastado. Esas superficies se reemplazan por componentes de alta durabilidad, lo que suele aliviar el dolor y devolver la movilidad de la articulación.</p>
+        <h2 class="reveal">Por qué le duele la rodilla</h2>
+        <p class="reveal">La rodilla es la articulación más grande y compleja del cuerpo, y la que más peso soporta. Por eso es también una de las más vulnerables a lesiones y a la artrosis (gonartrosis). Se estima que aproximadamente un tercio de las personas mayores de 45 años tiene dolor de rodilla, y ese dolor limita sus actividades diarias, su ánimo y su bienestar general.</p>
+        <p class="reveal">Hay muchas opciones, quirúrgicas y no quirúrgicas. Su médico le recomendará la más adecuada según su edad, su nivel de actividad y sus expectativas.</p>
       </div>
     </section>
 
     <section class="gp-section gp-section--gray">
       <div class="wrap">
-        <h2 class="reveal">Lo que debe saber</h2>
-        <ol class="gp-steps">
-          <li class="reveal"><div><h3>La cirugía dura de 60 a 90 minutos</h3><p>El tiempo exacto depende de cada caso.</p></div></li>
-          <li class="reveal"><div><h3>Camina con apoyo a las 24 horas</h3><p>La mayoría de los pacientes comienzan a caminar con andadera.</p></div></li>
-          <li class="reveal"><div><h3>Fortalezca el muslo antes de operar</h3><p>El cuádriceps hace más sencilla la rehabilitación.</p></div></li>
-        </ol>
+        <h2 class="reveal">Qué pasa en la artrosis</h2>
+        <p class="reveal">La rodilla está formada por tres huesos: el fémur (muslo), la tibia (pierna) y la rótula. Las superficies donde se tocan están cubiertas de cartílago, un tejido liso que, junto con el líquido sinovial, evita que los huesos rocen y se deterioren.</p>
+        <p class="reveal">En la artrosis, el cartílago se desgasta y los huesos empiezan a rozar directamente. El resultado es un dolor que empeora día a día y que limita la movilidad.</p>
       </div>
     </section>
 
     <section class="gp-section">
       <div class="wrap">
-        <h2 class="reveal">Preguntas frecuentes</h2>
-        <div class="gp-faq">
-          <details>
-            <summary>¿Cuánto dura una prótesis de rodilla?</summary>
-            <div class="ans"><p>Con una técnica y un seguimiento adecuados, muchas duran décadas. Depende de la actividad, el peso y los cuidados. Yo le daré una recomendación personalizada.</p></div>
-          </details>
-          <details>
-            <summary>¿Qué preparo en casa antes de operarme?</summary>
-            <div class="ans"><p>Un espacio seguro para caminar, sin tapetes ni cables. Una silla con respaldo y brazos, la andadera si se la indicaron, y sus cosas a la altura de la mano.</p></div>
-          </details>
-          <details>
-            <summary>¿Por qué hacer ejercicio antes de la cirugía?</summary>
-            <div class="ans"><p>Un músculo fuerte facilita los primeros días de movilidad. La guía de ejercicios tiene rutinas sencillas para hacer en casa.</p></div>
-          </details>
-        </div>
+        <h2 class="reveal">Qué es una prótesis total de rodilla</h2>
+        <p class="reveal">Una prótesis total de rodilla sustituye el hueso y el cartílago dañados por componentes de metal de alta resistencia, el componente femoral y la bandeja tibial. Entre ambos se coloca un inserto de plástico que cumple la función del cartílago y permite que el fémur se deslice sobre la tibia. Todos los materiales son altamente biocompatibles.</p>
+        <p class="reveal">Cuando el reemplazo sale bien, el alivio del dolor suele ser dramático y la función de la rodilla mejora mucho.</p>
       </div>
     </section>
 
     <section class="gp-section gp-section--gray">
       <div class="wrap">
+        <h2 class="reveal">Por qué una prótesis</h2>
+        <p class="reveal">La cirugía de prótesis total de rodilla tiene casi 50 años de historia y es un procedimiento frecuente y seguro para la artrosis avanzada. Se realizan alrededor de un millón de prótesis de rodilla al año en el mundo. Con un buen resultado, sus beneficios principales son:</p>
+        <ul class="gp-benefits">
+          <li class="reveal"><h3>Menos dolor</h3><p>El dolor disminuye rápidamente, de forma importante, y en general desaparece.</p></li>
+          <li class="reveal"><h3>Más movilidad</h3><p>La movilidad de la rodilla mejora de manera importante.</p></li>
+          <li class="reveal"><h3>Mejor calidad de vida</h3><p>Sus actividades diarias dejan de estar limitadas por el dolor y la falta de movilidad.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="gp-section">
+      <div class="wrap">
+        <h2 class="reveal">El camino hasta la cirugía</h2>
+        <ol class="gp-steps">
+          <li class="reveal"><div><h3>Estudios de imagen</h3><p>El cirujano solicita radiografías y estudios específicos de su rodilla.</p></div></li>
+          <li class="reveal"><div><h3>Réplica 3D de su rodilla</h3><p>Con esas imágenes se crea un modelo tridimensional de su rodilla y de los instrumentos quirúrgicos.</p></div></li>
+          <li class="reveal"><div><h3>Planificación del cirujano</h3><p>Ajusta el plan a su anatomía y define la posición del implante definitivo.</p></div></li>
+          <li class="reveal"><div><h3>Preparación para la cirugía</h3><p>Antes de operar, el cirujano prepara los instrumentos y todas las medidas de su prótesis.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gp-section gp-section--gray">
+      <div class="wrap">
+        <h2 class="reveal">Cómo prepararse</h2>
+        <p class="reveal">Antes de la operación, su médico puede pedirle análisis de sangre y orina, y posiblemente un electrocardiograma. También le hará un examen físico completo para asegurar que no hay factores que compliquen la operación.</p>
+        <ul class="gp-benefits">
+          <li class="reveal"><h3>Revise su piel</h3><p>Si la rodilla o la pierna tienen infección o irritación, consulte a su cirujano antes de la operación. Él le dirá cómo preparar la piel.</p></li>
+          <li class="reveal"><h3>Revise sus dientes</h3><p>La infección después de una prótesis es poco frecuente, pero puede ocurrir si bacterias llegan al torrente sanguíneo. Consulte a su dentista antes de operarse.</p></li>
+          <li class="reveal"><h3>Entregue su lista de medicamentos</h3><p>Incluya las dosis y los horarios. Su cirujano le dirá si debe suspender o cambiar alguno.</p></li>
+          <li class="reveal"><h3>Material especial</h3><p>Puede necesitar medias elásticas y muletas. Se rentan o compran en tiendas especializadas.</p></li>
+        </ul>
+        <h3 class="reveal gp-sub">Lleve el día de la cirugía</h3>
+        <ul class="gp-checks reveal">
+          <li>Su lista completa de medicamentos, con dosis y horarios</li>
+          <li>Radiografías y documentos de ingreso al hospital, con copia de su tarjeta de seguridad social o de su seguro</li>
+          <li>El material que le haya prescrito su médico (muletas, medias, etc.)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="gp-section">
+      <div class="wrap">
+        <h2 class="reveal">El día de la operación</h2>
+        <p class="reveal">La cirugía suele durar entre 1 y 2 horas. Usted estará fuera de su habitación más tiempo, por la preparación, la anestesia y la vigilancia durante la recuperación.</p>
+        <p class="reveal">Recibirá atención especial para calmar el dolor después de la operación. No dude en llamar, incluso de noche, para pedir alivio. Las enfermeras le harán revisiones periódicas.</p>
+      </div>
+    </section>
+
+    <section class="gp-section gp-section--gray">
+      <div class="wrap">
+        <h2 class="reveal">Después de la cirugía</h2>
+        <p class="reveal">Desde el primer día, personal especializado en su recuperación definirá el programa de rehabilitación más adecuado para usted y le acompañará en el proceso.</p>
+        <p class="reveal">La rehabilitación puede empezar el mismo día de la operación, con la aprobación de su médico. Podrá cargar peso según lo tolere y dejará las ayudas conforme mejore su comodidad.</p>
+      </div>
+    </section>
+
+    <section class="gp-section">
+      <div class="wrap">
+        <h2 class="reveal">Cuidados a largo plazo</h2>
+        <p class="reveal">Siga las indicaciones de su cirujano para reducir la probabilidad de complicaciones, que son poco frecuentes:</p>
+        <ol class="gp-steps">
+          <li class="reveal"><div><h3>Lleve una vida saludable y activa</h3></div></li>
+          <li class="reveal"><div><h3>Avise a su médico de su prótesis</h3><p>Si tiene fiebre, inflamación de garganta, inflamación pulmonar o algo similar, dígale que lleva una prótesis de rodilla.</p></div></li>
+          <li class="reveal"><div><h3>Acuda a chequeos generales periódicos</h3></div></li>
+        </ol>
+        <p class="reveal">Si tiene alguna preocupación sobre su rodilla, contacte a su médico.</p>
+      </div>
+    </section>
+
+    <section class="gp-section gp-section--gray">
+      <div class="wrap">
+        <h2 class="reveal">Preguntas frecuentes</h2>
+        <div class="gp-faq">
+          <details>
+            <summary>¿Cuánto dura la cirugía?</summary>
+            <div class="ans"><p>Suele durar entre 1 y 2 horas. El tiempo total fuera de su habitación es mayor, porque incluye la preparación, la anestesia y la recuperación.</p></div>
+          </details>
+          <details>
+            <summary>¿Cuándo empiezo a caminar?</summary>
+            <div class="ans"><p>La rehabilitación puede empezar el mismo día de la operación, con la aprobación de su médico. Cargará peso según lo tolere.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué debo llevar al hospital?</summary>
+            <div class="ans"><p>Su lista de medicamentos, sus radiografías y documentos de ingreso con copia de su tarjeta de seguridad social o de su seguro, y el material que le haya prescrito su médico.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué revisiones necesito antes de operarme?</summary>
+            <div class="ans"><p>Análisis de sangre y orina, posiblemente un electrocardiograma, examen físico completo, revisión de piel y dientes, y la lista de medicamentos.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="gp-section">
+      <div class="wrap">
         <h2 class="reveal">Ejercicios para hacer en casa</h2>
         <p class="reveal">Rutinas sencillas e ilustradas para fortalecer la rodilla mientras espera su fecha.</p>
-        <div class="gp-actions reveal">
-          <a class="gp-ex" href="https://clinicaderodillas.net/ejercicios-protesis.html"><img src="../EJERCICIOS/img/f1-1.jpg" alt="Ejemplo de uno de los ejercicios de prótesis de rodilla" loading="lazy"><span>Ver los ejercicios de prótesis</span></a>
-        </div>
+        <a class="gp-ex reveal" href="https://clinicaderodillas.net/ejercicios-protesis.html"><img src="../EJERCICIOS/img/f1-1.jpg" alt="Ejemplo de uno de los ejercicios de prótesis de rodilla" loading="lazy"><span>Ver los ejercicios de prótesis</span></a>
       </div>
     </section>
 
