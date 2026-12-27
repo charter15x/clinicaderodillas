@@ -239,6 +239,7 @@ main p a:not([class]), .content p a:not([class]), .container p a:not([class]) {
 .site-footer .brand__icon { filter: invert(1); }
 .site-footer__tree { display: block; width: 170px; height: auto; margin-top: 1.1rem; background: #fff; border-radius: var(--radius-sm); padding: .45rem .6rem; }
 .site-footer .brand__city { color: #8CC8FF; }
+.site-footer__cred { margin-top: .6rem; color: rgba(255, 255, 255, .85); font-size: .85rem; line-height: 1.6; max-width: 340px; }
 .site-footer__about { margin-top: .9rem; color: rgba(255, 255, 255, .7); line-height: 1.6; max-width: 300px; }
 .site-footer h2 {
   font-size: .78rem !important; font-weight: 600 !important; letter-spacing: .08em; text-transform: uppercase;
