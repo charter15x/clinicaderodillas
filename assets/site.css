@@ -315,11 +315,12 @@ html.fx-ready .card.fx-reveal.is-in { transition: transform .5s var(--ease), bor
 /* Aviso de funcionamiento COFEPRIS: texto informativo, sin logotipos oficiales */
 .cofepris-badge { display: inline-flex; align-items: center; gap: .45rem; padding: .3rem .75rem; border-radius: 999px; font-size: .78rem; line-height: 1.3; font-weight: 500; }
 .cofepris-badge__icon { flex-shrink: 0; }
-.cofepris-badge--footer { display: flex; width: fit-content; margin: .9rem 0 0; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .25); color: rgba(255, 255, 255, .9); }
-.cofepris-badge--footer .cofepris-badge__icon { color: #8CC8FF; }
+.cofepris-badge--footer { display: flex; width: fit-content; margin: 1rem 0 0; padding: .55rem 1rem; background: #fff; color: var(--c-navy); font-size: .85rem; font-weight: 600; }
+.cofepris-badge--footer .cofepris-badge__icon { color: var(--c-blue); }
 
 /* Aviso COFEPRIS sobre la imagen principal (portada y renta) */
-.cofepris-badge--hero { position: absolute; right: 12px; bottom: 12px; z-index: 3; background: var(--c-white); border: 1px solid var(--c-line); color: var(--c-navy); box-shadow: var(--shadow); font-size: .74rem; max-width: calc(100% - 24px); }
-.cofepris-badge--hero .cofepris-badge__icon { color: var(--c-blue); }
+.cofepris-badge--hero { position: absolute; right: 12px; bottom: 12px; z-index: 3; background: var(--c-navy); color: #fff; box-shadow: 0 4px 14px rgba(13, 27, 42, .3); font-size: .82rem; font-weight: 600; padding: .5rem .9rem; max-width: calc(100% - 24px); }
+.cofepris-badge--hero .cofepris-badge__icon { color: #8CC8FF; }
 .cofepris-badge--hero-left { right: auto; left: 12px; }
-.cofepris-badge--hero-top { top: 12px; bottom: auto; }
+.cofepris-badge--hero-top { top: auto; bottom: 12px; right: 12px; }
+@media (max-width: 600px) { .cofepris-badge--hero-top { bottom: 40px; } }
