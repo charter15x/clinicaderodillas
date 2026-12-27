@@ -317,3 +317,9 @@ html.fx-ready .card.fx-reveal.is-in { transition: transform .5s var(--ease), bor
 .cofepris-badge__icon { flex-shrink: 0; }
 .cofepris-badge--footer { display: flex; width: fit-content; margin: .9rem 0 0; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .25); color: rgba(255, 255, 255, .9); }
 .cofepris-badge--footer .cofepris-badge__icon { color: #8CC8FF; }
+
+/* Aviso COFEPRIS sobre la imagen principal (portada y renta) */
+.cofepris-badge--hero { position: absolute; right: 12px; bottom: 12px; z-index: 3; background: var(--c-white); border: 1px solid var(--c-line); color: var(--c-navy); box-shadow: var(--shadow); font-size: .74rem; max-width: calc(100% - 24px); }
+.cofepris-badge--hero .cofepris-badge__icon { color: var(--c-blue); }
+.cofepris-badge--hero-left { right: auto; left: 12px; }
+.cofepris-badge--hero-top { top: 12px; bottom: auto; }
