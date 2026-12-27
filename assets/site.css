@@ -181,7 +181,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 }
 .page-header h1, .header h1, .hero:not(.hero--home):not(.hero-landing) h1 {
   color: var(--c-navy) !important; font-weight: 700 !important;
-  font-family: Georgia, "Times New Roman", serif !important; letter-spacing: -.02em;
+  font-family: var(--font) !important; letter-spacing: -.02em;
   font-size: clamp(2.1rem, 4.2vw, 3.3rem) !important; line-height: 1.08 !important; margin-bottom: .75rem !important;
 }
 .page-header p, .header p { font-size: 1.08rem !important; }
