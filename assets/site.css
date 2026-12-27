@@ -114,6 +114,30 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
 .site-nav .site-nav__cta:hover { background: var(--c-navy); color: #fff; }
 .site-nav .site-nav__cta[aria-current="page"] { color: #fff; box-shadow: none; border-radius: var(--radius-sm); }
 
+/* Submenú de Recomendaciones */
+.site-nav__group { position: relative; display: flex; align-items: center; }
+.site-nav__more {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 36px; padding: 0; margin-left: .1rem;
+  background: none; border: 0; border-radius: var(--radius-sm); color: var(--c-navy); cursor: pointer;
+}
+.site-nav__more svg { width: 18px; height: 18px; transition: transform .15s; }
+.site-nav__more[aria-expanded="true"] svg { transform: rotate(180deg); }
+.site-nav__group.is-current > a { font-weight: 600; box-shadow: inset 0 -2px 0 var(--c-blue-2); border-radius: 0; }
+.site-nav__sub {
+  position: absolute; top: 100%; right: 0; min-width: 270px;
+  display: none; flex-direction: column; padding: .4rem;
+  background: var(--c-white); border: 1px solid var(--c-line); border-radius: var(--radius-sm);
+  box-shadow: 0 10px 28px rgba(13, 27, 42, .14);
+}
+.site-nav__group.is-open .site-nav__sub { display: flex; }
+.site-nav .site-nav__sub a { padding: .75rem .8rem; white-space: nowrap; }
+.site-nav .site-nav__sub a:hover { background: var(--c-gray-bg); }
+.site-nav .site-nav__sub a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--c-blue-2); }
+@media (hover: hover) and (min-width: 861px) {
+  .site-nav__group:hover .site-nav__sub { display: flex; }
+}
+
 .nav-toggle {
   display: none; align-items: center; justify-content: center;
   width: 44px; height: 44px; border-radius: var(--radius-sm);
@@ -139,6 +163,12 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus
   .site-nav > a:first-child { margin-left: 0; }
   .site-nav a { padding: .85rem .5rem; font-size: 1rem; border-bottom: 1px solid var(--c-gray-bg); border-radius: 0; }
   .site-nav a[aria-current="page"] { box-shadow: inset 3px 0 0 var(--c-blue-2); padding-left: .85rem; }
+  /* En celular las dos opciones se ven siempre, debajo de Recomendaciones */
+  .site-nav__group { flex-direction: column; align-items: stretch; }
+  .site-nav__more { display: none; }
+  .site-nav__sub { display: flex; position: static; min-width: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .site-nav .site-nav__sub a { padding: .85rem .5rem .85rem 1.6rem; white-space: normal; }
+  .site-nav__group.is-current > a { box-shadow: none; }
   .site-nav .site-nav__cta { margin: .75rem 0 0; justify-content: center; text-align: center; border-bottom: 0; border-radius: var(--radius-sm); }
 }
 

@@ -145,8 +145,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       footer { justify-content: center; text-align: center; }
     }
   </style>
-  <link rel="stylesheet" href="assets/site.css?v=20261226l">
-  <script src="assets/site.js?v=20261219a" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=20261227a">
+  <script src="assets/site.js?v=20261227a" defer></script>
 </head>
 <body class="has-mobile-cta">
 <!-- Google Tag Manager (noscript) -->
@@ -166,7 +166,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <a href="index.html">Inicio</a>
       <a href="citas.html">Citas</a>
       <a href="ejercicios.html" aria-current="page">Ejercicios</a>
-      <a href="recomendaciones.html">Recomendaciones</a>
+      <div class="site-nav__group">
+        <a href="recomendaciones.html">Recomendaciones</a>
+        <button class="site-nav__more" type="button" aria-expanded="false" aria-controls="sub-recomendaciones" aria-label="Ver opciones de Recomendaciones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="site-nav__sub" id="sub-recomendaciones">
+          <a href="guia-protesis/">Prótesis de rodilla</a>
+          <a href="indicaciones-postquirurgicas.html">Indicaciones postquirúrgicas</a>
+        </div>
+      </div>
       <a class="site-nav__cta" href="citas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Agendar cita</a>
     </nav>
   </div>

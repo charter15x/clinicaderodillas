@@ -22,6 +22,24 @@
 })();
 
 
+// Submenú del encabezado (botón con flecha; con el ratón también abre al pasar encima)
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.site-nav__group'), function (g) {
+    var b = g.querySelector('.site-nav__more');
+    if (!b) return;
+    function set(open) {
+      g.classList.toggle('is-open', open);
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    b.addEventListener('click', function () { set(b.getAttribute('aria-expanded') !== 'true'); });
+    g.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && g.classList.contains('is-open')) { e.stopPropagation(); set(false); b.focus(); }
+    });
+    g.addEventListener('focusout', function (e) { if (!g.contains(e.relatedTarget)) set(false); });
+    document.addEventListener('click', function (e) { if (!g.contains(e.target)) set(false); });
+  });
+})();
+
 // Revelado escalonado al hacer scroll (IntersectionObserver).
 // Se omite si la página trae su propio sistema (clases *reveal*) o si el usuario pide menos movimiento.
 (function () {
