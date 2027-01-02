@@ -355,3 +355,34 @@ html.fx-ready .card.fx-reveal.is-in { transition: transform .5s var(--ease), bor
 .cofepris-badge--hero-left { right: auto; left: 12px; }
 .cofepris-badge--hero-top { top: auto; bottom: 12px; right: 12px; }
 @media (max-width: 600px) { .cofepris-badge--hero-top { bottom: 40px; } }
+
+
+/* ── Tarjeta de WhatsApp con QR (portada y citas) ─────────────────────── */
+.wa-section { padding: 2.5rem 1.25rem; }
+.wa-section .wa-card { max-width: 1040px; margin: 0 auto; }
+.wa-card {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2.5rem;
+  margin-bottom: 1.5rem; padding: 2.25rem 2.5rem; border-radius: var(--radius-lg);
+  background: var(--c-navy); color: #fff;
+}
+.wa-card .wa-card__title { margin: 0 0 .6rem; color: #fff; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.15; }
+.wa-card p { margin: 0; max-width: 46ch; color: rgba(255, 255, 255, .85); line-height: 1.55; }
+.container a.wa-card__btn, .wa-card__btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+  margin: 1.4rem 0 .9rem; min-height: 52px; padding: .8rem 1.75rem; border-radius: var(--radius-sm);
+  background: #15803D; color: #fff; font-size: 1.05rem; font-weight: 600; text-decoration: none;
+  transition: background-color .35s var(--ease);
+}
+.wa-card__btn:hover { background: #166534; }
+.wa-card__btn svg { width: 22px; height: 22px; fill: #fff; flex-shrink: 0; }
+.wa-card .wa-card__note { font-size: .85rem; color: rgba(255, 255, 255, .72); }
+.wa-card__qr { text-align: center; }
+.wa-card__qr svg { display: block; width: 176px; height: 176px; margin: 0 auto .7rem; border-radius: var(--radius); background: #fff; }
+.wa-card__qr p { font-size: .9rem; }
+/* En el celular el QR sobra: nadie escanea su propia pantalla */
+@media (max-width: 760px) {
+  .wa-section { padding: 1.5rem 1rem; }
+  .wa-card { grid-template-columns: 1fr; padding: 1.6rem 1.35rem; }
+  .wa-card__qr { display: none; }
+  .wa-card__btn { width: 100%; }
+}
